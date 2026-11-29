@@ -114,3 +114,19 @@ Art is known for just having paint, color, any types of shapes on canvases and p
  *  Unlike other art apps that just make you go step by step, and even make you pay, this app can highlight the things you need to improve on by showing the ways you should work on with your pencil and how you do it.
  *  It can even give you ideas if you're ever stuck on what else to add onto your drawings.
  *  In case you also want to find the right colors to add, the Artistic scanner will give you many colors that you can think of and you can test that out my editing the picture you took and adding those details with color background or fill in the colors or specific things you want to fill in. 
+
+* Idea 2: 3D art projector
+ *  What this does is it can turn your drawings into a 3d hologram.
+ *  You will actually be able to rotate your own drawings instead of having to look at it on a screen, it helps visualize what something may look like in the real world.
+ *  Artists can rotate their creations in all types of angles, not just one.
+ *  Artists can adjust the size, shape, details, and other features of their creations.
+ *  It can also change the appearance of their creations, such as making it look metallic, colorful, and have this glass appearance.
+
+* Idea 3: Emotion color pen
+ * Artists can select emotions such as happiness, sadness, anger, or peacefulness, and the pen can suggest matching colors for the emotions
+ * The tip of the pen can glow in different colors depending on the artists selects.
+ * It creates color combinations based on the artist's chosen mood.
+ * It can also have voice commands, for example an artist can say, "I want a peaceful color palette."
+ * It can suggest different color combinations to help artists communicate a particular feeling through their artwork.
+ * There will be a small touchscreen display showing the selected colors.
+ * A small button that allows artists to select the words or emotions they want to choose. 
