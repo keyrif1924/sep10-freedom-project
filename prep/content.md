@@ -116,7 +116,7 @@ Art is known for just having paint, color, any types of shapes on canvases and p
  *  In case you also want to find the right colors to add, the Artistic scanner will give you many colors that you can think of and you can test that out my editing the picture you took and adding those details with color background or fill in the colors or specific things you want to fill in. 
 
 * Idea 2: 3D art projector
- *  What this does is it can turn your drawings into a 3d hologram.
+ *  What this does is it can turn your drawings into a 3D hologram.
  *  You will actually be able to rotate your own drawings instead of having to look at it on a screen, it helps visualize what something may look like in the real world.
  *  Artists can rotate their creations in all types of angles, not just one.
  *  Artists can adjust the size, shape, details, and other features of their creations.
