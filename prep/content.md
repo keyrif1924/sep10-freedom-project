@@ -61,7 +61,7 @@ Art is known for just having paint, color, any types of shapes on canvases and p
   * It's unique for the way its painting engine stimulates, the way paint behaves helping digital artwork resemble traditional watercolor and other painting media.
   * Hardware: Supported Windows and macOS computers.
   * The cost: Rebelle 8 costs $89.99, while Rebelle 8 pro costs $149.99. Students and teachers can qualify for a 40% educational discount.
-    <a href= https://www.escapemotions.com/products/rebelle/about> rebelleimage</a>
+    <b><a href="https://fixthephoto.com/rebelle-real-media-painting-software-review.html"> Rebelle app image </a> 
 
 * Third app I looked into: <a href=https://www.pureref.com> PurRef</a>
   * Pureref is a visual reference board used by artists.
