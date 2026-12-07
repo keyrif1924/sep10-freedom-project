@@ -49,7 +49,9 @@ Art is known for just having paint, color, any types of shapes on canvases and p
   * Hardware: Windows, macOS, and Linux computers.
   * The cost: Free
     
-  ![Krita.jpg](<img width="460" height="215" alt="header-2" src="https://github.com/user-attachments/assets/6a4d91c3-a717-45ea-a582-ca2048fc29be" />)
+ <b><a href="<img src="https://colorgrade13.wordpress.com/wp-content/uploads/2014/03/krita.png" alt="Krita Studio: Digital Painting Program – Must Check Out – Dreaming Of Rivers"/><img width="768" height="503" alt="image" src="https://github.com/user-attachments/assets/db80da19-3d07-4e13-b1eb-2075ea6b387c" /> Image of Krita app</a>
+
+
  
 
 * Second app I looked into: <a href=https://www.escapemotions.com/products/rebelle/about> Rebelle real media paint software</a>
