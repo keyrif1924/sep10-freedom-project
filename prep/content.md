@@ -63,7 +63,7 @@ Art is known for just having paint, color, any types of shapes on canvases and p
   * The cost: Rebelle 8 costs $89.99, while Rebelle 8 pro costs $149.99. Students and teachers can qualify for a 40% educational discount.
     <b><a href="https://fixthephoto.com/rebelle-real-media-painting-software-review.html"> Rebelle app image </a> 
 
-* Third app I looked into: <a href=https://www.pureref.com> PurRef</a>
+* Third app I looked into: <a href=https://www.pureref.com> PureRef</a>
   * Pureref is a visual reference board used by artists.
   * It lets artists collect and arrange reference images in one workspace.
   * Artists can use it to organize character designs, poses, and color inspiration.
@@ -72,6 +72,8 @@ Art is known for just having paint, color, any types of shapes on canvases and p
   * It focuses on organizing visual references rather than creating artwork itself.
   * Hardware: Windows, macOs, and Linux computers 
   * The cost: Pay-what-you-want-model. You can choose how much to pay.
+    <b><a href="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fbrandon3d.com%2Fpureref-image-reference-software-review-and-tutorial%2F&ved=0CBcQjRxqFwoTCPjI65GmypgDFQAAAAAdAAAAABBV&opi=89978449"/> PureRef app Image </a>
+
 
 ## Hardware/Devices
 * Google Research: "Art devices that artists use"
