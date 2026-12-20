@@ -10,7 +10,7 @@ The Artistic scanner would allow artists to take a picture of their artwork and 
 After brainstorming my ideas, I finalized the descriptions of all three inventions so they would be ready to add to my website. I made sure to explain what each invention does, how it works, and how it could benefit artists for their future creations of art. I also included specific features to make each idea more detailed and interesting. This helped me organize my ideas and make them easier for readers to understand instead of having everything all piled on top of each other which makes it harder for things to be acknowledge and understood. My next step is to add the finalized content to my website and make sure everything is organized properly.
 
 ## Sources
-
+While brainstorming my future technology inventions, I used my research on existing art technologies, such as 
 
 
 
